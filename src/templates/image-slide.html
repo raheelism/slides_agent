@@ -1,0 +1,9 @@
+<section>
+    <h2>{{ heading }}</h2>
+    <img src="data:image/png;base64,{{ image }}" alt="Slide Image">
+    <ul>
+        {% for bullet in bullets %}
+        <li>{{ bullet }}</li>
+        {% endfor %}
+    </ul>
+</section>
